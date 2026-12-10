@@ -1,0 +1,268 @@
+Prometheus not reachable, starting: kubectl -n monitoring port-forward svc/prometheus-server 9090:80
+rep 1, C2, reuse
+  ch3-c2-reuse-all-r1-2109: started (4 stages)
+  ch3-c2-reuse-all-r1-2109: Succeeded, 4 of 4 stages measured, stage energy 1118.8 J, node energy 11416.843 J
+rep 1, C2, base
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  ch3-c2-base-p1-r1-89c2: started (3 stages)
+  ch3-c2-base-p1-r1-89c2: Succeeded, 3 of 3 stages measured, stage energy 878.5 J, node energy 8278.212 J
+  ch3-c2-base-p2-r1-788d: started (3 stages)
+  ch3-c2-base-p2-r1-788d: Succeeded, 3 of 3 stages measured, stage energy 725.9 J, node energy 7078.107 J
+rep 1, C1, base
+  ch3-c1-base-p1-r1-f220: started (4 stages)
+  ch3-c1-base-p1-r1-f220: Succeeded, 4 of 4 stages measured, stage energy 529.1 J, node energy 5905.052 J
+  ch3-c1-base-p2-r1-4d98: started (3 stages)
+  ch3-c1-base-p2-r1-4d98: Succeeded, 3 of 3 stages measured, stage energy 285.4 J, node energy 3247.148 J
+rep 1, C1, reuse
+  ch3-c1-reuse-all-r1-a67b: started (6 stages)
+  ch3-c1-reuse-all-r1-a67b: Succeeded, 6 of 6 stages measured, stage energy 591.8 J, node energy 7536.796 J
+rep 1, C3, reuse
+  ch3-c3-reuse-all-r1-ff2d: started (8 stages)
+  ch3-c3-reuse-all-r1-ff2d: Succeeded, 8 of 8 stages measured, stage energy 1216.1 J, node energy 13719.398 J
+rep 1, C3, base
+  ch3-c3-base-p1-r1-a4b3: started (3 stages)
+  ch3-c3-base-p1-r1-a4b3: Succeeded, 3 of 3 stages measured, stage energy 879.3 J, node energy 8585.054 J
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  ch3-c3-base-p2-r1-503a: started (3 stages)
+  ch3-c3-base-p2-r1-503a: Succeeded, 3 of 3 stages measured, stage energy 709.8 J, node energy 7381.183 J
+  ch3-c3-base-p3-r1-d91d: started (4 stages)
+  ch3-c3-base-p3-r1-d91d: Succeeded, 4 of 4 stages measured, stage energy 529.0 J, node energy 6312.659 J
+  ch3-c3-base-p4-r1-f9b0: started (4 stages)
+  ch3-c3-base-p4-r1-f9b0: Succeeded, 4 of 4 stages measured, stage energy 538.8 J, node energy 6273.532 J
+rep 2, C2, reuse
+  ch3-c2-reuse-all-r2-ed82: started (4 stages)
+  ch3-c2-reuse-all-r2-ed82: Succeeded, 4 of 4 stages measured, stage energy 1104.5 J, node energy 11091.34 J
+rep 2, C2, base
+  ch3-c2-base-p1-r2-ca97: started (3 stages)
+  ch3-c2-base-p1-r2-ca97: Succeeded, 3 of 3 stages measured, stage energy 872.2 J, node energy 8819.669 J
+  ch3-c2-base-p2-r2-86e9: started (3 stages)
+  ch3-c2-base-p2-r2-86e9: Succeeded, 3 of 3 stages measured, stage energy 715.7 J, node energy 7482.976 J
+rep 2, C3, reuse
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  ch3-c3-reuse-all-r2-3dd0: started (8 stages)
+  ch3-c3-reuse-all-r2-3dd0: Succeeded, 8 of 8 stages measured, stage energy 1213.1 J, node energy 14292.211 J
+rep 2, C3, base
+  ch3-c3-base-p1-r2-251f: started (3 stages)
+  ch3-c3-base-p1-r2-251f: Succeeded, 3 of 3 stages measured, stage energy 876.0 J, node energy 8221.04 J
+  ch3-c3-base-p2-r2-5115: started (3 stages)
+  ch3-c3-base-p2-r2-5115: Succeeded, 3 of 3 stages measured, stage energy 718.9 J, node energy 7086.526 J
+  ch3-c3-base-p3-r2-ede7: started (4 stages)
+  ch3-c3-base-p3-r2-ede7: Succeeded, 4 of 4 stages measured, stage energy 537.9 J, node energy 6072.71 J
+  ch3-c3-base-p4-r2-61c0: started (4 stages)
+  ch3-c3-base-p4-r2-61c0: Succeeded, 4 of 4 stages measured, stage energy 538.4 J, node energy 6019.457 J
+rep 2, C1, base
+  ch3-c1-base-p1-r2-99e5: started (4 stages)
+  ch3-c1-base-p1-r2-99e5: Succeeded, 4 of 4 stages measured, stage energy 545.3 J, node energy 6064.546 J
+  ch3-c1-base-p2-r2-d6db: started (3 stages)
+  ch3-c1-base-p2-r2-d6db: Succeeded, 3 of 3 stages measured, stage energy 289.1 J, node energy 3258.979 J
+rep 2, C1, reuse
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  ch3-c1-reuse-all-r2-afab: started (6 stages)
+  ch3-c1-reuse-all-r2-afab: Succeeded, 6 of 6 stages measured, stage energy 588.4 J, node energy 7456.672 J
+rep 3, C2, reuse
+  ch3-c2-reuse-all-r3-5f55: started (4 stages)
+  ch3-c2-reuse-all-r3-5f55: Succeeded, 4 of 4 stages measured, stage energy 1137.4 J, node energy 11259.775 J
+rep 3, C2, base
+  ch3-c2-base-p1-r3-597b: started (3 stages)
+  ch3-c2-base-p1-r3-597b: Succeeded, 3 of 3 stages measured, stage energy 863.4 J, node energy 8734.933 J
+  ch3-c2-base-p2-r3-233e: started (3 stages)
+  ch3-c2-base-p2-r3-233e: Succeeded, 3 of 3 stages measured, stage energy 726.0 J, node energy 7732.362 J
+rep 3, C3, reuse
+  ch3-c3-reuse-all-r3-b2da: started (8 stages)
+  ch3-c3-reuse-all-r3-b2da: Succeeded, 8 of 8 stages measured, stage energy 1236.4 J, node energy 14044.121 J
+rep 3, C3, base
+  ch3-c3-base-p1-r3-a98a: started (3 stages)
+  ch3-c3-base-p1-r3-a98a: Succeeded, 3 of 3 stages measured, stage energy 884.9 J, node energy 8475.56 J
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  waiting: the hourly backup job on gisele runs around minute 17
+  ch3-c3-base-p2-r3-2203: started (3 stages)
+  ch3-c3-base-p2-r3-2203: Succeeded, 3 of 3 stages measured, stage energy 719.8 J, node energy 7165.07 J
+  ch3-c3-base-p3-r3-9d59: started (4 stages)
+  ch3-c3-base-p3-r3-9d59: Succeeded, 4 of 4 stages measured, stage energy 531.5 J, node energy 6013.903 J
+  ch3-c3-base-p4-r3-32ed: started (4 stages)
+  ch3-c3-base-p4-r3-32ed: Succeeded, 4 of 4 stages measured, stage energy 523.4 J, node energy 5981.315 J
+rep 3, C1, reuse
+  ch3-c1-reuse-all-r3-0fd7: started (6 stages)
+  ch3-c1-reuse-all-r3-0fd7: Succeeded, 6 of 6 stages measured, stage energy 587.5 J, node energy 7518.351 J
+rep 3, C1, base
+  ch3-c1-base-p1-r3-858a: started (4 stages)
+  ch3-c1-base-p1-r3-858a: Succeeded, 4 of 4 stages measured, stage energy 545.3 J, node energy 6545.733 J
+  ch3-c1-base-p2-r3-bea6: started (3 stages)
+  ch3-c1-base-p2-r3-bea6: Succeeded, 3 of 3 stages measured, stage energy 284.6 J, node energy 3611.826 J
+Done. Results are in results/stages.csv and results/pods.csv
